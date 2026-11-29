@@ -10,6 +10,7 @@ Number decisions sequentially as `NNNN-<slug>.md`, starting from `0001`.
 | ADR | Title | Status |
 | --- | ----- | ------ |
 | [0001-documentation-layout.md](0001-documentation-layout.md) | Documentation layout | accepted |
+| [0002-unnumbered-documentation-layout.md](0002-unnumbered-documentation-layout.md) | Unnumbered documentation layout | accepted |
 
 ## Writing an ADR
 
@@ -19,7 +20,7 @@ add a row to the table above.
 Use an ADR only when the decision is cross-cutting, difficult to reverse, or
 creates a durable compatibility, security, or operational commitment. For a
 component-local implementation trade-off, use
-[design decisions](../02-design/01-decisions/README.md) instead.
+[design decisions](../design/decision/README.md) instead.
 
 Once a decision is superseded, mark it and link to its replacement — do not
 rewrite history.

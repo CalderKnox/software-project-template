@@ -14,4 +14,4 @@ Add files only in the three subfolders above. Child directories keep their
 own `_template.md`. This directory is an index and has no parent template
 to copy. Contributor mechanics (branches, commits,
 pull requests) stay in [CONTRIBUTING.md](../../CONTRIBUTING.md). Recurring
-engineering tasks belong in [04-playbooks/](../04-playbooks/).
+engineering tasks belong in [playbooks/](../playbooks/).

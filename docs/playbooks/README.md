@@ -15,7 +15,7 @@ _None yet — add playbooks and list them here._
 - One topic per playbook, linked from this index
 
 Contributor onboarding belongs in
-[06-guides/developer-guides/](../06-guides/developer-guides/). Procedures for
-operating the system in production belong in [05-runbooks/](../05-runbooks/).
+[guides/developer-guides/](../guides/developer-guides/). Procedures for
+operating the system in production belong in [runbooks/](../runbooks/).
 
 Start a new document by copying [_template.md](_template.md).

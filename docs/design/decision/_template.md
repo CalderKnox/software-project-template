@@ -7,7 +7,7 @@
 
 <!-- Use for a component-local implementation trade-off. Promote a decision
 that is cross-cutting, difficult to reverse, or a durable compatibility,
-security, or operational commitment to 01-adrs. -->
+security, or operational commitment to adrs. -->
 
 ## Context
 

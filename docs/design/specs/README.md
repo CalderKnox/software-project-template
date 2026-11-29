@@ -10,8 +10,8 @@ _None yet — add specifications and list them here._
 | Document | Description |
 | -------- | ----------- |
 
-Interface and schema contracts belong in [03-api/](../../03-api/); this
+Interface and schema contracts belong in [api/](../../api/); this
 directory covers behavior. Ideas still under discussion belong in
-[00-rfcs/](../../00-rfcs/).
+[rfcs/](../../rfcs/).
 
 Start a new document by copying [_template.md](_template.md).

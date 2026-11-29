@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Migrated the documentation and test directory layout from numeric prefixes (`00-rfcs` through `08-archive`) to unnumbered names (`rfcs`, `adrs`, `design`, `api`, `playbooks`, `runbooks`, `guides`, `reference`, `archive`, and `unit`, `integration`, `regression` in `tests/`). Updated `scripts/docs-check.sh`, the section indexes, `AGENTS.md`, `ADOPTING.md`, and the CI comment to match. See ADR 0002.
 - `.gitignore` now targets entries named `.db` and `.sqlite` at any depth instead of every `.db` file.
 - The editor ignore section no longer excludes `.orca`, `.omc`, or files named `.pi`; `.pi/` directories remain covered by the local agent-state section.
 - The JetBrains IDE ignore rule now uses an explicit recursive pattern.

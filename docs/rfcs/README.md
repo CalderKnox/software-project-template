@@ -21,14 +21,14 @@ row to the table above and keep its status current.
 `draft → review → accepted / rejected → implemented`
 
 A replaced RFC stays in this directory and is marked `superseded`. Leave it
-here rather than moving it to `08-archive/`.
+here rather than moving it to [`archive/`](../archive/).
 
 Once an RFC is accepted, move implementation detail into
-[02-design/00-architecture/](../02-design/00-architecture/),
-[02-design/02-modules/](../02-design/02-modules/),
-[02-design/03-specs/](../02-design/03-specs/), or
-[03-api/](../03-api/). Record an ADR in [01-adrs/](../01-adrs/) when the
+[design/architecture/](../design/architecture/),
+[design/module/](../design/module/),
+[design/specs/](../design/specs/), or
+[api/](../api/). Record an ADR in [adrs/](../adrs/) when the
 outcome is cross-cutting, difficult to reverse, or a durable compatibility,
 security, or operational commitment. Otherwise record a design decision under
-[02-design/01-decisions/](../02-design/01-decisions/). Leave accepted RFC
+[design/decision/](../design/decision/). Leave accepted RFC
 text in place.
