@@ -1,0 +1,16 @@
+# Reference
+
+Look-it-up material: glossary, configuration and environment reference,
+compatibility matrices, and external links.
+
+## Contents
+
+_None yet — add reference documents and list them here._
+
+| Document | Description |
+| -------- | ----------- |
+
+Reference is consultative, not narrative — keep it factual and complete.
+Interface and schema contracts belong in [api/](../api/).
+
+Start a new document by copying [_template.md](_template.md).

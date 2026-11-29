@@ -57,21 +57,21 @@ exit is expected until adoption is finished.
 | --- | --- |
 | Source | `src/` |
 | Tests | `tests/`; read [tests/README.md](tests/README.md) before adding a layer |
-| Significant proposal before building | `docs/00-rfcs/` |
-| Cross-cutting, hard-to-reverse, or durable commitment | `docs/01-adrs/` |
-| Component-local implementation trade-off | `docs/02-design/01-decisions/` |
-| Recurring engineering how-to | `docs/04-playbooks/` |
-| Production operation | `docs/05-runbooks/` |
-| Contributor onboarding | `docs/06-guides/developer-guides/` |
+| Significant proposal before building | `docs/rfcs/` |
+| Cross-cutting, hard-to-reverse, or durable commitment | `docs/adrs/` |
+| Component-local implementation trade-off | `docs/design/decision/` |
+| Recurring engineering how-to | `docs/playbooks/` |
+| Production operation | `docs/runbooks/` |
+| Contributor onboarding | `docs/guides/developer-guides/` |
 
 Follow [docs/README.md](docs/README.md) when those rows are not enough. Copy
 the `_template.md` in the destination directory. Do not add
-`docs/_template.md`, `docs/02-design/_template.md`, or
-`docs/06-guides/_template.md`.
+`docs/_template.md`, `docs/design/_template.md`, or
+`docs/guides/_template.md`.
 
 Create a conditional test layer only when its Enable cell in
-`tests/README.md` is true. Always-on layers already present are `00-unit`,
-`01-integration`, and `05-regression`.
+`tests/README.md` is true. Always-on layers already present are `unit`,
+`integration`, and `regression`.
 
 ## Making a change
 
@@ -91,5 +91,5 @@ In the same change: add the language manifest, replace the `toolchain` job in
 `.github/workflows/ci.yml` (leave the Node and Python samples commented, write
 a new job, and pin every action to a commit SHA), put `{lint command}` and
 `{test command}` in this file and in the README, and add one real test under
-`tests/00-unit/`. In the pull request that adds a language, also add the
+`tests/unit/`. In the pull request that adds a language, also add the
 matching CodeQL matrix row and Dependabot ecosystem.

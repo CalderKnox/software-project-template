@@ -54,3 +54,9 @@ htmlcov/
 # Local agent state is machine-local; do not commit.
 .pi/
 .claude/settings.local.json
+
+# --- Documentation source files ---
+# A user-wide ignore such as **/[0-9]*.* must not hide numbered ADR and RFC
+# documents. Repo ignore rules take precedence over the global excludes file.
+!docs/adrs/[0-9]*.md
+!docs/rfcs/[0-9]*.md
