@@ -16,7 +16,7 @@ _None yet — add API documents and list them here._
 - Schema definitions and migration notes
 - Versioning and compatibility policy
 
-Published contracts are drafts until `tests/contract/` is wired into CI.
+Published contracts are drafts until `tests/api/` is wired into CI.
 Interface changes still under discussion belong in
 [rfcs/](../rfcs/).
 

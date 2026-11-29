@@ -81,7 +81,7 @@ check_contains "docs/runbooks/README.md" "../reference/"
 check_contains "docs/guides/README.md" "../playbooks/"
 check_contains "docs/guides/tutorials/README.md" "../../playbooks/"
 check_contains "docs/guides/tutorials/README.md" "../developer-guides/"
-check_contains "docs/api/README.md" "tests/contract/"
+check_contains "docs/api/README.md" "tests/api/"
 
 if ((failures)); then
   exit 1

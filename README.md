@@ -61,7 +61,7 @@ This is the standard top-level structure. Keep new code consistent with it:
 │   ├── README.md            # Documentation home and table of contents
 │   ├── rfcs/                # Proposals for significant changes, open for review
 │   ├── adrs/                # Architecture decision records (ADRs)
-│   ├── design/              # System design: architecture, decisions, modules, specs
+│   ├── design/              # System design: architecture, decisions, modules, specs, and cross-cutting areas
 │   ├── api/                 # API contracts and schema reference
 │   ├── playbooks/           # How-to guides for recurring engineering tasks
 │   ├── runbooks/            # Operational procedures: deploy, monitor, respond
