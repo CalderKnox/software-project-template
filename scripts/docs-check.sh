@@ -30,7 +30,7 @@ fi
 
 index_only() {
   case "$1" in
-    docs/02-design | docs/06-guides) return 0 ;;
+    docs/design | docs/guides) return 0 ;;
     *) return 1 ;;
   esac
 }
@@ -70,18 +70,18 @@ check_contains() {
   fi
 }
 
-check_contains "docs/00-rfcs/README.md" "../01-adrs/"
-check_contains "docs/01-adrs/README.md" "../02-design/01-decisions/README.md"
-check_contains "docs/02-design/README.md" "../01-adrs/"
-check_contains "docs/02-design/00-architecture/README.md" "Start from [_template.md](_template.md)."
-check_contains "docs/02-design/01-decisions/README.md" "../../01-adrs/"
-check_contains "docs/04-playbooks/README.md" "../06-guides/developer-guides/"
-check_contains "docs/04-playbooks/README.md" "../05-runbooks/"
-check_contains "docs/05-runbooks/README.md" "../07-reference/"
-check_contains "docs/06-guides/README.md" "../04-playbooks/"
-check_contains "docs/06-guides/tutorials/README.md" "../../04-playbooks/"
-check_contains "docs/06-guides/tutorials/README.md" "../developer-guides/"
-check_contains "docs/03-api/README.md" "tests/02-contract/"
+check_contains "docs/rfcs/README.md" "../adrs/"
+check_contains "docs/adrs/README.md" "../design/decision/README.md"
+check_contains "docs/design/README.md" "../adrs/"
+check_contains "docs/design/architecture/README.md" "Start from [_template.md](_template.md)."
+check_contains "docs/design/decision/README.md" "../../adrs/"
+check_contains "docs/playbooks/README.md" "../guides/developer-guides/"
+check_contains "docs/playbooks/README.md" "../runbooks/"
+check_contains "docs/runbooks/README.md" "../reference/"
+check_contains "docs/guides/README.md" "../playbooks/"
+check_contains "docs/guides/tutorials/README.md" "../../playbooks/"
+check_contains "docs/guides/tutorials/README.md" "../developer-guides/"
+check_contains "docs/api/README.md" "tests/api/"
 
 if ((failures)); then
   exit 1

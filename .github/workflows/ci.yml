@@ -17,7 +17,7 @@ concurrency:
 jobs:
   # Successful placeholder only. This job does not build or test anything.
   # Replace it before anyone treats it as a required test check, then run test
-  # layers in numeric order (see tests/README.md). Leave the samples commented.
+  # layers in the order shown in tests/README.md. Leave the samples commented.
   # Write a new job and pin every action to a commit SHA, as checkout is
   # pinned below. Common setups:
   #

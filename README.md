@@ -1,7 +1,7 @@
 # {Project Name}
 
-This repository is a project template. Follow [ADOPTING.md](ADOPTING.md) and
-delete that file when the checklist is done.
+This repository is a project template. Follow [ADOPTING.md](ADOPTING.md).
+Delete that file when the checklist is done.
 
 {One-paragraph description: what this project does, who it is for, and why it exists.}
 
@@ -49,7 +49,7 @@ operational guides. Coding agents should follow [AGENTS.md](AGENTS.md).
 
 ## Project structure
 
-Standard top-level layout — keep new code consistent with it:
+This is the standard top-level structure. Keep new code consistent with it:
 
 ```text
 .
@@ -59,19 +59,19 @@ Standard top-level layout — keep new code consistent with it:
 ├── .pre-commit-config.yaml  # prek hooks, including scripts/docs-check.sh
 ├── docs/                    # Documentation (each subdir indexed by README.md)
 │   ├── README.md            # Documentation home and table of contents
-│   ├── 00-rfcs/             # Proposals for significant changes, open for review
-│   ├── 01-adrs/             # Architecture decision records (ADRs)
-│   ├── 02-design/           # System design: architecture, decisions, modules, specs
-│   ├── 03-api/              # API contracts and schema reference
-│   ├── 04-playbooks/        # How-to guides for recurring engineering tasks
-│   ├── 05-runbooks/         # Operational procedures: deploy, monitor, respond
-│   ├── 06-guides/           # Developer, user, and tutorial guides
-│   ├── 07-reference/        # Reference material: glossary, configuration
-│   └── 08-archive/          # Superseded and historical documents
+│   ├── rfcs/                # Proposals for significant changes, open for review
+│   ├── adrs/                # Architecture decision records (ADRs)
+│   ├── design/              # System design: architecture, decisions, modules, specs, and cross-cutting areas
+│   ├── api/                 # API contracts and schema reference
+│   ├── playbooks/           # How-to guides for recurring engineering tasks
+│   ├── runbooks/            # Operational procedures: deploy, monitor, respond
+│   ├── guides/              # Developer, user, and tutorial guides
+│   ├── reference/           # Reference material: glossary, configuration
+│   └── archive/             # Superseded and historical documents
 ├── examples/                # Runnable usage examples
 ├── scripts/                 # docs-check.sh and check-placeholders.sh
 ├── src/                     # Source code
-├── tests/                   # Automated tests (numbered layers; see tests/README.md)
+├── tests/                   # Automated tests (see tests/README.md for the layers)
 ├── tools/                   # Project-specific repository tooling
 ├── ADOPTING.md              # Checklist to finish before the repository is public
 ├── AGENTS.md                # Instructions for coding agents (replace tokens)
@@ -86,7 +86,7 @@ Standard top-level layout — keep new code consistent with it:
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). By participating in this project you
-agree to abide by the [Code of Conduct](CODE_OF_CONDUCT.md).
+agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Security
 
@@ -94,4 +94,4 @@ See [SECURITY.md](SECURITY.md) for how to report vulnerabilities.
 
 ## License
 
-Distributed under the [MIT License](LICENSE).
+This project is distributed under the [MIT License](LICENSE).
